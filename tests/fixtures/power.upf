@@ -1,0 +1,5 @@
+# Power intent
+set_design_top top
+create_power_domain PD_CORE -elements {u_core}
+create_supply_net VDD -domain PD_CORE
+set_domain_supply_net PD_CORE -primary_power_net VDD -primary_ground_net VSS

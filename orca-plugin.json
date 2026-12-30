@@ -1,0 +1,65 @@
+{
+  "manifestVersion": 2,
+  "id": "eda-syntax",
+  "name": "EDA Syntax",
+  "version": "0.1.0",
+  "description": "Syntax highlighting for EDA constraints, scripts, filelists and analog netlists.",
+  "repository": "https://github.com/EDATECHPAPA/orca-eda-syntax",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "capabilities": [],
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "eda-tcl",
+        "title": "EDA Tcl and Constraints",
+        "scopeName": "source.eda-tcl",
+        "path": "syntaxes/eda-tcl.tmLanguage.json",
+        "configuration": "configurations/tcl.language-configuration.json",
+        "extensions": [
+          ".sdc",
+          ".xdc",
+          ".upf",
+          ".cpf",
+          ".tcl",
+          ".do"
+        ]
+      },
+      {
+        "id": "eda-filelist",
+        "title": "EDA Filelist",
+        "scopeName": "source.eda-filelist",
+        "path": "syntaxes/filelist.tmLanguage.json",
+        "configuration": "configurations/filelist.language-configuration.json",
+        "extensions": [
+          ".f"
+        ]
+      },
+      {
+        "id": "eda-spice",
+        "title": "SPICE and CDL",
+        "scopeName": "source.eda-spice",
+        "path": "syntaxes/spice.tmLanguage.json",
+        "configuration": "configurations/spice.language-configuration.json",
+        "extensions": [
+          ".sp",
+          ".cir",
+          ".cdl"
+        ]
+      },
+      {
+        "id": "eda-spectre",
+        "title": "Spectre",
+        "scopeName": "source.eda-spectre",
+        "path": "syntaxes/spectre.tmLanguage.json",
+        "configuration": "configurations/spectre.language-configuration.json",
+        "extensions": [
+          ".scs"
+        ]
+      }
+    ]
+  },
+  "license": "MIT"
+}
